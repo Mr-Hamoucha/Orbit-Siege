@@ -15,3 +15,9 @@ Drag your ship to dodge incoming fire. Your cannons fire automatically. Collect 
 The game saves progress locally and includes sound controls and pause. Use an up-to-date Android System WebView.
 
 By [Mr-Hamoucha](https://github.com/Mr-Hamoucha)
+
+## Design notes
+
+Automatic fire leaves one thumb free to steer. Dragging moves the ship relative to its last position so it stays visible even when the player touches a different part of the screen.
+
+[Report a problem](https://github.com/Mr-Hamoucha/Orbit-Siege/issues/new) · [More games by Hamza](https://github.com/Mr-Hamoucha/Mr-Hamoucha)
